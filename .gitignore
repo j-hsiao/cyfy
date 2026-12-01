@@ -1,0 +1,5 @@
+.*.sw*
+*~
+build
+__pycache__
+*.pyc
